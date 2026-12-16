@@ -1,4 +1,7 @@
 # CVE-2026-129841 — Apache OFBiz Latent Code-Injection Weakness in Portal Page Handling
+<div align="center">
+  <img src="https://raw.githubusercontent.com/dharmstm/Apache-Security-Research/main/Cybersecurity%20research%20milestone_%20CVE-2026-129841.jpg" alt="CVE-2026-129841 — Dharmendra Kumar" width="80%"/>
+</div>
 
 ## 1. Advisory metadata
 
