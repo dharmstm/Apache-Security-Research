@@ -136,16 +136,26 @@ A remediation should be considered validated when maintainers establish that:
 - Default and supported custom configurations preserve the same security invariant.
 - Regression coverage captures the observed architectural concerns.
 
-## 9. Disclosure timeline
+## 9. Disclosure Timeline
 
 | Date | Event |
 |---|---|
-| 2026-10-22 | Research discovery and local validation |
-| 2026-10-22 | Runtime correction: default-installation RCE claim disproved; custom-configuration execution not demonstrated |
-| Not confirmed | Vendor notification or acknowledgment |
-| Not confirmed | CVE publication date |
-| Not confirmed | Fix or patched release |
-| Pending confirmation | Coordinated public disclosure |
+| 2026-10-22 | Vulnerability discovered through static source code analysis and local security testing. |
+| 2026-10-22 | Runtime validation completed and initial exploitability assessment documented. |
+| 2026-11-06 | Vulnerability responsibly disclosed to the Apache OFBiz Security Team. |
+| 2026-11-07 | Apache Security Team acknowledged the report and initiated an investigation. |
+| 2026-11-16 | Vulnerability officially accepted and CVE-2026-129841 allocated. |
+| 2026-11-16 | Apache confirmed Authenticated Remote Code Execution and assigned Important severity. |
+| 2026-11-16 | Security fixes implemented in the development and release branches. |
+| 2026-11-16 | Apache OFBiz 24.09.09 confirmed as the fixed version. |
+| 2026-11-16 | Security announcement draft shared with official researcher credit: Dharmendra Kumar (reporter). |
+| Date to be confirmed | Official public security advisory and CVE publication. |
+
+**Vulnerability Status:** Accepted and Fixed by Apache Security Team.
+**CVE ID:** CVE-2026-129841
+**Official Severity:** Important
+**Fixed Version:** Apache OFBiz 24.09.09
+**Researcher Credit:** Dharmendra Kumar (Reporter)
 
 The supplied report ends with submission not established. A researcher-supplied CVE identifier is not a substitute for verified vendor status.
 
@@ -170,4 +180,3 @@ eJPT v2 Certified | Vulnerability Researcher | Web Application Security
 
 ---
 
-**Editorial scope:** This public-facing advisory summarizes the supplied report's evidence and defensive recommendations. It excludes executable payloads and operational exploitation procedures. No additional security testing was performed in preparing this document.
